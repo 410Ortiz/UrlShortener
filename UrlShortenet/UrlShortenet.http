@@ -1,0 +1,6 @@
+@UrlShortenet_HostAddress = http://localhost:5082
+
+GET {{UrlShortenet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
